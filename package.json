@@ -82,7 +82,7 @@
     "@eeacms/volto-embed": "12.0.0",
     "@eeacms/volto-embed-content": "2.0.0",
     "@eeacms/volto-embed-static-content": "2.0.0",
-    "@eeacms/volto-freshwater-policy": "2.0.3",
+    "@eeacms/volto-freshwater-policy": "2.0.4",
     "@eeacms/volto-genai-blocks": "1.0.2",
     "@eeacms/volto-globalsearch": "5.0.0",
     "@eeacms/volto-object-widget": "10.0.0",
