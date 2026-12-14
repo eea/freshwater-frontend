@@ -2427,10 +2427,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eeacms/volto-context-navigation@npm:1.0.0":
-  version: 1.0.0
-  resolution: "@eeacms/volto-context-navigation@npm:1.0.0"
-  checksum: 8766eaa739ec9dd9df6bb6ba5ce483864e9d26c4e9301d8ede9c6b358864052b776b000947b9dc179c636b8e39ad1bb5663f9bdfc2c81b6abd11a78073e26915
+"@eeacms/volto-context-navigation@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@eeacms/volto-context-navigation@npm:1.1.1"
+  checksum: ba3a7835de388c9c6a39d29f1b964fb25eb56ba1be1a88d638c8b9bfee16d5fc378d31d078ff26e15742fc1af13450e462c92b2f437324c19144a63457788926
   languageName: node
   linkType: hard
 
@@ -18219,7 +18219,7 @@ __metadata:
     "@dnd-kit/utilities": 3.2.2
     "@eeacms/volto-block-toc": 10.0.0
     "@eeacms/volto-citation": 3.0.0
-    "@eeacms/volto-context-navigation": 1.0.0
+    "@eeacms/volto-context-navigation": 1.1.1
     "@eeacms/volto-custom-html-block": 0.1.2
     "@eeacms/volto-datablocks": 10.0.0
     "@eeacms/volto-datahub": 5.0.0
