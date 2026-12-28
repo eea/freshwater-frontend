@@ -2834,10 +2834,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eeacms/volto-genai-blocks@npm:1.0.2":
-  version: 1.0.2
-  resolution: "@eeacms/volto-genai-blocks@npm:1.0.2"
-  checksum: 9963a25fde164604d5b67476496f86a759153c12da8e84dbe4d3ea537b823c269aa35803aa970887503e9b98f7156b828ea3835b088050bbc66febcf953a815c
+"@eeacms/volto-genai-blocks@npm:1.0.3":
+  version: 1.0.3
+  resolution: "@eeacms/volto-genai-blocks@npm:1.0.3"
+  peerDependencies:
+    "@plone/volto": ">=19.0.0 <20.0.0"
+    classnames: ^2.5.1
+    react: ^18.2.0
+    react-dom: ^18.2.0
+    react-intl: ^3.12.1
+    react-redux: ^8.1.2
+    react-toastify: ^5.5.0
+    semantic-ui-react: ^2.1.5
+  checksum: 7e560c60e0f033938d12118a2c7b8f262e224a7c2cd7ac62ea774f3417f350cba9767a21e303aeecb713a62cff85457d4d0a728ebccf4ead85299aaf28460878
   languageName: node
   linkType: hard
 
@@ -18235,7 +18244,7 @@ __metadata:
     "@eeacms/volto-embed-content": 2.0.0
     "@eeacms/volto-embed-static-content": 2.0.0
     "@eeacms/volto-freshwater-policy": 2.0.4
-    "@eeacms/volto-genai-blocks": 1.0.2
+    "@eeacms/volto-genai-blocks": 1.0.3
     "@eeacms/volto-globalsearch": 5.0.0
     "@eeacms/volto-object-widget": 10.0.0
     "@eeacms/volto-openlayers-map": 2.0.1
